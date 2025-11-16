@@ -1,0 +1,101 @@
+
+body{
+    font-family: poppins, sans-serif;
+    background:linear-gradient(#333333, #006D77,#333333);
+    background-attachment: fixed;
+    color: #fff;
+    overflow-x: hidden;
+}
+/* main section */
+.sim
+{
+  margin-top: 180px;
+}
+
+
+
+/* skill   */
+.card-img-top {
+    height: 200px; 
+    object-fit: cover; 
+}
+html {
+    scroll-behavior: smooth;
+}
+ 
+ /* about start */
+
+
+
+/* Styling the profile photo */
+.profile-photo {
+  
+    width: 100%;
+    height: auto; 
+    
+ background-image:url(../images/slide.png) ;
+    /* border:2px solid black; */
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+  
+   
+   
+}
+
+.profile-card {
+    transition: transform 0.3s ease-in-out;
+    border: 1px solid #dee2e6;
+    height: 350px;
+    
+    border-radius: 50%;
+   
+    
+}
+
+
+.profile-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175) !important; 
+}
+
+.bio-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+}
+
+.contact-info i {
+    color: #0d6efd; 
+}
+
+.skillset li {
+    padding: 0.2rem 0;
+}
+.word
+
+{
+    word-spacing: 5px;
+    letter-spacing: 5px;
+}
+
+
+/* contact */
+.form-control.bg-dark {
+    border: 1px solid #7254aa !important; 
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.social-icons a {
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ca1527 !important; /* Danger color on hover */
+}
+.contact2{
+  background:linear-gradient(#034657, #38767a,#01441a) ;
+}
